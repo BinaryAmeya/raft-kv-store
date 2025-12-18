@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  node1:
+    build: .
+    command: python src/node/raft_node.py 1
+    ports:
+      - "6001:6001"
+
+  node2:
+    build: .
+    command: python src/node/raft_node.py 2
+    ports:
+      - "6002:6002"
+
+  node3:
+    build: .
+    command: python src/node/raft_node.py 3
+    ports:
+      - "6003:6003"
